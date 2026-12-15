@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>经营工作台 · 把思考变成资产</title>
+  <meta name="description" content="零售行业操盘手的公开经营系统：观察、判断、方案、行动。知识即资产，网站即作品。" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/400.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/700.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>
+          <span class="brand-name">经营工作台</span><br />
+          <span class="brand-sub">OPS·DESK</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="index.html" class="active" aria-current="page">首页</a>
+        <a href="cards.html">索引卡</a>
+        <a href="map.html">知识地图</a>
+      </nav>
+      <div class="clock" id="clock" aria-label="系统时钟"></div>
+    </div>
+  </header>
+
+  <div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"></div></div>
+
+  <main>
+    <!-- 首页 Hero -->
+    <section class="wrap hero">
+      <div>
+        <p class="hero-status">SYSTEM ONLINE · 周度整理进行中 · 输出即资产</p>
+        <h1>把思考，变成<span class="accent">资产</span>。</h1>
+        <p class="hero-sub">
+          零售行业操盘手的公开经营系统。<br />
+          <span class="flow">flomo 采集 → AI 原子化 → 周度整理</span>，输出
+          观察 / 判断 / 方案 / 行动。不记录日常，只沉淀判断；每一次输出，
+          都在抬高市场对这张名片的预期。
+        </p>
+        <div class="metrics" id="metrics"></div>
+      </div>
+
+      <aside class="id-card" aria-label="个人名片">
+        <div class="id-head"><span>ID CARD</span><span id="id-status"><span class="status-dot" aria-hidden="true"></span>可合作</span></div>
+        <div class="id-body" id="id-body"></div>
+      </aside>
+    </section>
+
+    <!-- 精选卡片 -->
+    <section class="section">
+      <div class="wrap">
+        <h2 class="h2"><span class="idx">01</span>精选读数</h2>
+        <p class="lead">四张卡片，一窥判断的成色。全部内容见「索引卡」。</p>
+        <div class="featured-grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <!-- 本周整理 -->
+    <section class="section">
+      <div class="wrap">
+        <h2 class="h2"><span class="idx">02</span>本周整理</h2>
+        <p class="lead">周度节奏的外化：每周一次，把想法整理成下一步。</p>
+        <div class="weekly">
+          <div class="weekly-digest">
+            <p class="weekly-label">WEEKLY DIGEST · W51</p>
+            <h3>本周把「客户分层」从想法变成了行动</h3>
+            <p>
+              按「毛利贡献 × 增长潜力 × 配合度」把客户分成四层：战略层、
+              增长层、维持层、退出层。本周完成模型，下周给战略层的 3 家
+              客户做联合选品画像——拜访议题从「催单」换成「联合选品」。
+            </p>
+          </div>
+          <div class="weekly-next" id="weekly-next"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 运行模式 -->
+    <section class="section">
+      <div class="wrap">
+        <h2 class="h2"><span class="idx">03</span>运行模式</h2>
+        <p class="lead">手机是入口，周度是节奏，下一步是输出：一条把随手记变成资产的流水线。</p>
+        <div class="pipeline">
+          <div class="pipe">
+            <span class="pipe-no">01</span>
+            <span class="pipe-name">flomo</span>
+            <span class="pipe-desc">收件箱 · 语音转录</span>
+          </div>
+          <span class="pipe-arrow" aria-hidden="true">→</span>
+          <div class="pipe">
+            <span class="pipe-no">02</span>
+            <span class="pipe-name">Obsidian</span>
+            <span class="pipe-desc">知识库 · 长期沉淀</span>
+          </div>
+          <span class="pipe-arrow" aria-hidden="true">→</span>
+          <div class="pipe">
+            <span class="pipe-no">03</span>
+            <span class="pipe-name">AI 原子化</span>
+            <span class="pipe-desc">拆卡 · 打标签 · 提判断</span>
+          </div>
+          <span class="pipe-arrow" aria-hidden="true">→</span>
+          <div class="pipe">
+            <span class="pipe-no">04</span>
+            <span class="pipe-name">周度整理</span>
+            <span class="pipe-desc">每周一次 · 合并与取舍</span>
+          </div>
+          <span class="pipe-arrow" aria-hidden="true">→</span>
+          <div class="pipe">
+            <span class="pipe-no">05</span>
+            <span class="pipe-name">下一步规划</span>
+            <span class="pipe-desc">输出 · 行动卡</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 两扇门 -->
+    <section class="section">
+      <div class="wrap">
+        <h2 class="h2"><span class="idx">04</span>进入系统</h2>
+        <p class="lead">两条路径进入这套系统：按时间浏览卡片，或按结构俯瞰地图。</p>
+        <div class="doors">
+          <a class="door" href="cards.html">
+            <p class="door-idx">CARD INDEX</p>
+            <h3>索引卡</h3>
+            <p>按分类与标签浏览全部原子卡片：行业洞察、业务通透、行动输出。</p>
+            <span class="arrow">→</span>
+          </a>
+          <a class="door" href="map.html">
+            <p class="door-idx">KNOWLEDGE MAP</p>
+            <h3>知识地图</h3>
+            <p>零售 → 渠道差异 → 客户；业务 → 经营、系统、产品、供应链。结构即论证。</p>
+            <span class="arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 订阅与社群 -->
+    <section class="section">
+      <div class="wrap">
+        <h2 class="h2"><span class="idx">05</span>订阅与社群</h2>
+        <p class="lead">预期管理不是单向广播：订阅本周整理，或者来交换判断。</p>
+        <div class="community">
+          <div class="sub-panel">
+            <p class="weekly-label">WEEKLY · 每周一封</p>
+            <h3>订阅「本周整理」</h3>
+            <p class="community-desc">每周一次：三条判断 + 一个下一步。没有日常，没有推送轰炸。</p>
+            <a class="btn" id="sub-btn" href="#">邮件订阅</a>
+            <p class="note">也可以直接写信：<a id="sub-mail" href="#"></a></p>
+          </div>
+          <div class="community-panel">
+            <p class="weekly-label">COMMUNITY · 同路人</p>
+            <h3>交换判断的人</h3>
+            <div class="id-row"><span class="k">WECHAT</span><span id="community-wechat">待补充</span></div>
+            <div class="id-row"><span class="k">GROUP</span><span id="community-group">待开通</span></div>
+            <div class="id-row"><span class="k">MAIL</span><span id="community-mail">you@example.com</span></div>
+            <p class="note">社群规则：只谈判断与方案，不发广告、不灌水。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>经营工作台 OPS·DESK · v0.2</span>
+      <span>数据源：flomo / Obsidian · 周度整理</span>
+      <span>© <span id="year"></span> 你的名字 · <a href="map.html">知识地图</a></span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

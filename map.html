@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>知识地图 · 经营工作台</title>
+  <meta name="description" content="行业洞察 × 业务通透 × 行动输出：零售 → 渠道差异 → 客户；业务 → 经营、系统、产品、供应链。" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/400.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/700.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>
+          <span class="brand-name">经营工作台</span><br />
+          <span class="brand-sub">OPS·DESK</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="cards.html">索引卡</a>
+        <a href="map.html" class="active" aria-current="page">知识地图</a>
+      </nav>
+      <div class="clock" id="clock" aria-label="系统时钟"></div>
+    </div>
+  </header>
+
+  <div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"></div></div>
+
+  <main>
+    <section class="section">
+      <div class="wrap">
+        <h2 class="h2"><span class="idx">MAP</span>知识地图</h2>
+        <p class="lead">结构即论证：点开任意节点，看这个判断挂在体系的哪个位置。</p>
+
+        <div class="map-layout">
+          <aside class="map-panel">
+            <h3>TREE VIEW</h3>
+            <div class="filters" style="margin:0 0 12px 8px;">
+              <button class="fbtn" id="expand-all">展开全部</button>
+              <button class="fbtn" id="collapse-all">折叠</button>
+            </div>
+            <div id="tree" role="tree" aria-label="知识地图树"></div>
+          </aside>
+
+          <div id="node-detail" class="node-detail"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>经营工作台 OPS·DESK · v0.2</span>
+      <span>数据源：flomo / Obsidian · 周度整理</span>
+      <span>© <span id="year"></span> 你的名字 · <a href="cards.html">索引卡</a></span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/map.js"></script>
+</body>
+</html>
