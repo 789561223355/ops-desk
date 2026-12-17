@@ -7,7 +7,7 @@
 
 - 线上地址：https://789561223355.github.io/ops-desk/
 - 仓库：https://github.com/789561223355/ops-desk
-- 生活的一面：https://789561223355.github.io/silver-spark/
+- 生活的一面：[一根茜草](https://789561223355.github.io/silver-spark/)
 
 ## 目录结构
 
